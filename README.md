@@ -1,4 +1,4 @@
-# Studio PM
+# Stage
 
 Project management for film producers. Built with Next.js, Supabase, and Claude AI.
 
