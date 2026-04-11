@@ -32,5 +32,5 @@ export async function GET(request: NextRequest) {
     if (!error) return response
   }
 
-  return NextResponse.redirect(`${baseUrl}/auth/login?error=auth_failed`)
+  return NextResponse.redirect(`${baseUrl}/auth/login?error=${encodeURIComponent(error?.message ?? 'no_code')}`)
 }
